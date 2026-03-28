@@ -1,0 +1,9 @@
+{
+  "name": "blocked",
+  "signals": {
+    "volatility": 88,
+    "drawdown": 79,
+    "liquidity_stress": 72,
+    "trend_fragility": 81
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "calm",
+  "signals": {
+    "volatility": 20,
+    "drawdown": 15,
+    "liquidity_stress": 10,
+    "trend_fragility": 20
+  }
+}

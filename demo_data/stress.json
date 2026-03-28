@@ -1,0 +1,9 @@
+{
+  "name": "stress",
+  "signals": {
+    "volatility": 82,
+    "drawdown": 71,
+    "liquidity_stress": 63,
+    "trend_fragility": 68
+  }
+}
